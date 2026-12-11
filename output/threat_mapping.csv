@@ -1,0 +1,55 @@
+vuln_id,type,cwe,capec,attack_technique,attack_name,tactic,stride,status
+CVE-2011-2523,CVE,CWE-78,UNMAPPED,UNMAPPED,N/A,UNMAPPED,Elevation of Privilege,Unmapped (No direct CAPEC->ATT&CK link in taxonomy)
+CVE-2012-2122,CVE,CWE-287,CAPEC-114,T1548,Abuse Elevation Control Mechanism,privilege-escalation,Elevation of Privilege,Mapped
+CVE-2012-2122,CVE,CWE-287,CAPEC-115,T1548,Abuse Elevation Control Mechanism,privilege-escalation,Elevation of Privilege,Mapped
+CVE-2012-2122,CVE,CWE-287,CAPEC-57,T1040,Network Sniffing,credential-access,Information Disclosure,Mapped
+CVE-2012-2122,CVE,CWE-287,CAPEC-57,T1040,Network Sniffing,discovery,Information Disclosure,Mapped
+CVE-2012-2122,CVE,CWE-287,CAPEC-593,T1185,Browser Session Hijacking,collection,Information Disclosure,Mapped
+CVE-2012-2122,CVE,CWE-287,CAPEC-593,T1550.001,Application Access Token,lateral-movement,Spoofing,Mapped
+CVE-2012-2122,CVE,CWE-287,CAPEC-593,T1563,Remote Service Session Hijacking,lateral-movement,Spoofing,Mapped
+CVE-2012-2122,CVE,CWE-287,CAPEC-633,T1134,Access Token Manipulation,stealth,Tampering,Mapped
+CVE-2012-2122,CVE,CWE-287,CAPEC-633,T1134,Access Token Manipulation,privilege-escalation,Elevation of Privilege,Mapped
+CVE-2012-2122,CVE,CWE-287,CAPEC-650,T1505.003,Web Shell,persistence,Tampering,Mapped
+CVE-2012-2122,CVE,CWE-287,CAPEC-94,T1557,Adversary-in-the-Middle,credential-access,Information Disclosure,Mapped
+CVE-2012-2122,CVE,CWE-287,CAPEC-94,T1557,Adversary-in-the-Middle,collection,Information Disclosure,Mapped
+CVE-2016-5195,CVE,CWE-362,UNMAPPED,UNMAPPED,N/A,UNMAPPED,Elevation of Privilege,Unmapped (No direct CAPEC->ATT&CK link in taxonomy)
+CVE-2017-0144,CVE,CWE-119,UNMAPPED,UNMAPPED,N/A,UNMAPPED,Elevation of Privilege,Unmapped (No direct CAPEC->ATT&CK link in taxonomy)
+CVE-2017-5638,CVE,CWE-755,UNMAPPED,UNMAPPED,N/A,UNMAPPED,Elevation of Privilege,Unmapped (No direct CAPEC->ATT&CK link in taxonomy)
+CVE-2017-7494,CVE,CWE-94,CAPEC-35,T1027.006,HTML Smuggling,stealth,Tampering,Mapped
+CVE-2017-7494,CVE,CWE-94,CAPEC-35,T1027.009,Embedded Payloads,stealth,Tampering,Mapped
+CVE-2017-7494,CVE,CWE-94,CAPEC-35,T1564.009,Resource Forking,stealth,Tampering,Mapped
+CVE-2018-15473,CVE,CWE-362,UNMAPPED,UNMAPPED,N/A,UNMAPPED,Elevation of Privilege,Unmapped (No direct CAPEC->ATT&CK link in taxonomy)
+CVE-2018-7600,CVE,CWE-20,CAPEC-13,T1574.006,Dynamic Linker Hijacking,stealth,Tampering,Mapped
+CVE-2018-7600,CVE,CWE-20,CAPEC-13,T1574.006,Dynamic Linker Hijacking,execution,Elevation of Privilege,Mapped
+CVE-2018-7600,CVE,CWE-20,CAPEC-13,T1574.007,Path Interception by PATH Environment Variable,stealth,Tampering,Mapped
+CVE-2018-7600,CVE,CWE-20,CAPEC-13,T1574.007,Path Interception by PATH Environment Variable,execution,Elevation of Privilege,Mapped
+CVE-2018-7600,CVE,CWE-20,CAPEC-267,T1027,Obfuscated Files or Information,stealth,Tampering,Mapped
+CVE-2018-7600,CVE,CWE-20,CAPEC-31,T1539,Steal Web Session Cookie,credential-access,Information Disclosure,Mapped
+CVE-2018-7600,CVE,CWE-20,CAPEC-473,T1036.001,Invalid Code Signature,stealth,Tampering,Mapped
+CVE-2018-7600,CVE,CWE-20,CAPEC-473,T1553.002,Code Signing,defense-impairment,Tampering,Mapped
+CVE-2019-0708,CVE,CWE-416,UNMAPPED,UNMAPPED,N/A,UNMAPPED,Elevation of Privilege,Unmapped (No direct CAPEC->ATT&CK link in taxonomy)
+CVE-2019-11510,CVE,CWE-22,UNMAPPED,UNMAPPED,N/A,UNMAPPED,Elevation of Privilege,Unmapped (No direct CAPEC->ATT&CK link in taxonomy)
+CVE-2020-1472,CVE,CWE-330,CAPEC-112,T1110,Brute Force,credential-access,Information Disclosure,Mapped
+CVE-2020-1472,CVE,CWE-330,CAPEC-485,T1552.004,Private Keys,credential-access,Information Disclosure,Mapped
+CVE-2021-22205,CVE,CWE-78,UNMAPPED,UNMAPPED,N/A,UNMAPPED,Elevation of Privilege,Unmapped (No direct CAPEC->ATT&CK link in taxonomy)
+CVE-2021-26855,CVE,CWE-918,UNMAPPED,UNMAPPED,N/A,UNMAPPED,Elevation of Privilege,Unmapped (No direct CAPEC->ATT&CK link in taxonomy)
+CVE-2021-3156,CVE,CWE-787,UNMAPPED,UNMAPPED,N/A,UNMAPPED,Elevation of Privilege,Unmapped (No direct CAPEC->ATT&CK link in taxonomy)
+CVE-2021-34527,CVE,CWE-269,CAPEC-122,T1548,Abuse Elevation Control Mechanism,privilege-escalation,Elevation of Privilege,Mapped
+CVE-2021-34527,CVE,CWE-269,CAPEC-233,T1548,Abuse Elevation Control Mechanism,privilege-escalation,Elevation of Privilege,Mapped
+CVE-2021-4034,CVE,CWE-787,UNMAPPED,UNMAPPED,N/A,UNMAPPED,Elevation of Privilege,Unmapped (No direct CAPEC->ATT&CK link in taxonomy)
+CVE-2021-41773,CVE,CWE-22,UNMAPPED,UNMAPPED,N/A,UNMAPPED,Elevation of Privilege,Unmapped (No direct CAPEC->ATT&CK link in taxonomy)
+CVE-2021-43798,CVE,CWE-22,UNMAPPED,UNMAPPED,N/A,UNMAPPED,Elevation of Privilege,Unmapped (No direct CAPEC->ATT&CK link in taxonomy)
+CVE-2021-44228,CVE,"CWE-502,CWE-917",UNMAPPED,UNMAPPED,N/A,UNMAPPED,Elevation of Privilege,Unmapped (No direct CAPEC->ATT&CK link in taxonomy)
+CVE-2022-0847,CVE,CWE-665,UNMAPPED,UNMAPPED,N/A,UNMAPPED,Elevation of Privilege,Unmapped (No direct CAPEC->ATT&CK link in taxonomy)
+CVE-2022-22965,CVE,CWE-94,CAPEC-35,T1027.006,HTML Smuggling,stealth,Tampering,Mapped
+CVE-2022-22965,CVE,CWE-94,CAPEC-35,T1027.009,Embedded Payloads,stealth,Tampering,Mapped
+CVE-2022-22965,CVE,CWE-94,CAPEC-35,T1564.009,Resource Forking,stealth,Tampering,Mapped
+CVE-2022-26134,CVE,CWE-917,UNMAPPED,UNMAPPED,N/A,UNMAPPED,Elevation of Privilege,Unmapped (No direct CAPEC->ATT&CK link in taxonomy)
+MC1,Misconfiguration,CWE-521 / CWE-307,CAPEC-70,T1078.001,Default Accounts,stealth,Spoofing,Mapped via CAPEC (Try Common or Default Usernames and Passwords)
+MC1,Misconfiguration,CWE-521 / CWE-307,CAPEC-70,T1078.001,Default Accounts,persistence,Tampering,Mapped via CAPEC (Try Common or Default Usernames and Passwords)
+MC1,Misconfiguration,CWE-521 / CWE-307,CAPEC-70,T1078.001,Default Accounts,privilege-escalation,Elevation of Privilege,Mapped via CAPEC (Try Common or Default Usernames and Passwords)
+MC1,Misconfiguration,CWE-521 / CWE-307,CAPEC-70,T1078.001,Default Accounts,initial-access,Spoofing,Mapped via CAPEC (Try Common or Default Usernames and Passwords)
+MC2,Misconfiguration,CWE-521 / CWE-307,CAPEC-16,T1078,Valid Accounts,stealth,Spoofing,Mapped via CAPEC (Dictionary-based Password Attack)
+MC2,Misconfiguration,CWE-521 / CWE-307,CAPEC-16,T1078,Valid Accounts,persistence,Tampering,Mapped via CAPEC (Dictionary-based Password Attack)
+MC2,Misconfiguration,CWE-521 / CWE-307,CAPEC-16,T1078,Valid Accounts,privilege-escalation,Elevation of Privilege,Mapped via CAPEC (Dictionary-based Password Attack)
+MC2,Misconfiguration,CWE-521 / CWE-307,CAPEC-16,T1078,Valid Accounts,initial-access,Spoofing,Mapped via CAPEC (Dictionary-based Password Attack)
